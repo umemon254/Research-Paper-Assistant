@@ -1,0 +1,69 @@
+.upload-row {
+  display: flex;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.dropzone {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 120px;
+  border: 2px dashed var(--card-border);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.dropzone:hover {
+  border-color: var(--accent-green);
+  color: var(--accent-green);
+}
+
+.dropzone__icon {
+  font-size: 24px;
+}
+
+.link-form {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  justify-content: center;
+}
+
+.link-form__label {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.link-form__row {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.link-form__row input {
+  flex: 1;
+  padding: var(--space-3);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.status-list {
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}

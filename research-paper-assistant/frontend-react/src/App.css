@@ -1,0 +1,9 @@
+.app {
+  min-height: 100vh;
+}
+
+.app__main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}

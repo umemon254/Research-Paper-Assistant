@@ -1,0 +1,56 @@
+.comparison-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+}
+
+.comparison-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 600px;
+  font-size: 13px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  border: 1px solid var(--card-border);
+  padding: var(--space-3);
+  text-align: left;
+  vertical-align: top;
+  min-width: 180px;
+}
+
+.comparison-table thead th {
+  background: var(--accent-green);
+  color: white;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+}
+
+.comparison-table__corner {
+  background: var(--ink) !important;
+  min-width: 140px !important;
+}
+
+.comparison-table tbody th {
+  background: var(--accent-brass-soft);
+  color: var(--accent-brass);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  min-width: 140px;
+}
+
+.comparison-table tbody tr:nth-child(even) td {
+  background: var(--paper);
+}
+
+.comparison-table td {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}

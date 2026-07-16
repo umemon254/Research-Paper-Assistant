@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+uploaded_pdfs/*.pdf
+backend/exports/
+backend-flask/exports/
+backend-flask/vector_store/
+node_modules/
+frontend-react/dist/
+.DS_Store

@@ -1,0 +1,111 @@
+.panel {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-6);
+  margin-bottom: var(--space-5);
+}
+
+.panel__header {
+  margin-bottom: var(--space-5);
+}
+
+.panel__title {
+  font-size: 19px;
+}
+
+.panel__subtitle {
+  margin: var(--space-1) 0 0;
+  color: var(--ink-soft);
+  font-size: 13.5px;
+}
+
+.btn {
+  font-size: 14px;
+  font-weight: 500;
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background: var(--accent-green);
+  color: white;
+}
+.btn--primary:hover:not(:disabled) {
+  background: #244430;
+}
+
+.btn--secondary {
+  background: var(--card);
+  border-color: var(--card-border);
+  color: var(--ink);
+}
+.btn--secondary:hover:not(:disabled) {
+  border-color: var(--accent-green);
+}
+
+.btn--brass {
+  background: var(--accent-brass);
+  color: white;
+}
+.btn--brass:hover:not(:disabled) {
+  background: #937023;
+}
+
+.banner {
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  font-size: 13.5px;
+  margin-bottom: var(--space-4);
+}
+
+.banner--error {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid #e0b8b8;
+}
+
+.empty-state {
+  padding: var(--space-7) var(--space-5);
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 14px;
+  border: 1px dashed var(--card-border);
+  border-radius: var(--radius);
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--ink-soft);
+  font-size: 14px;
+  padding: var(--space-4) 0;
+}
+
+.loading__spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--card-border);
+  border-top-color: var(--accent-green);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}

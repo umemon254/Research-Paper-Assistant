@@ -1,0 +1,61 @@
+.nav {
+  background: var(--card);
+  border-bottom: 1px solid var(--card-border);
+  padding: var(--space-5) var(--space-6) 0;
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.nav__brand-mark {
+  font-family: var(--font-display);
+  font-size: 32px;
+  color: var(--accent-green);
+  line-height: 1;
+}
+
+.nav__title {
+  font-size: 22px;
+}
+
+.nav__subtitle {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.nav__tabs {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.nav__tab {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: var(--space-3) var(--space-4);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.nav__tab:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.nav__tab--active {
+  color: var(--accent-green);
+  border-bottom-color: var(--accent-green);
+}
+
+@media (max-width: 720px) {
+  .nav__tabs {
+    overflow-x: auto;
+  }
+}

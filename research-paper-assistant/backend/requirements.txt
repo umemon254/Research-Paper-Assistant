@@ -1,0 +1,24 @@
+# Version pins use minimum versions (>=) rather than exact pins for the
+# packages that ship compiled/binary wheels (pymupdf, pydantic, sqlalchemy).
+#
+# Why: exact pins from when this project started (pymupdf==1.24.10,
+# pydantic==2.9.2) predate Python 3.14 and do NOT have prebuilt Windows
+# wheels for it. Pip then tries to compile them from source, which requires
+# Visual Studio's C++ build tools - causing "Unable to find Visual Studio"
+# errors on machines that don't have them installed.
+#
+# Using >= lets pip pick the newest matching release, which has prebuilt
+# wheels for current Python versions. Verified directly against PyPI's
+# wheel listings (July 2026) for cp310 through cp314 on win_amd64.
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy>=2.0.36
+python-dotenv==1.0.1
+pydantic>=2.11.0
+requests==2.32.3
+pymupdf>=1.26.0
+pdfplumber==0.11.4
+python-docx==1.1.2
+openpyxl==3.1.5
+python-multipart==0.0.9
